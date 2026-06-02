@@ -1,5 +1,6 @@
-const closingSet = new Set([")", "]", "}"]);
-const balancedPairs = new Set(["()", "[]", "{}"]);
+// @ts-check
+
+const { closingSet, balancedPairs } = require("./index.js");
 const extractCharacterReg = /[^(|)|{|}|[\]]/g;
 
 /**

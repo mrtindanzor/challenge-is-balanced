@@ -1,6 +1,8 @@
-const closingSet = new Set([")", "]", "}"]);
+// @ts-check
+
+export const closingSet = new Set([")", "]", "}"]);
+export const balancedPairs = new Set(["()", "[]", "{}"]);
 const characterAppearances = new Set([...closingSet, "(", "[", "{"]);
-const balancedPairs = new Set(["()", "[]", "{}"]);
 
 /**
  * @param {string} text
